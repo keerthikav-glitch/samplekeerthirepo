@@ -112,7 +112,7 @@ Legend: `[ ]` todo, `[~]` in progress, `[x]` done, `[!]` blocked
 - [x] T22 Input validation and edge cases
 - [x] T23 Tests pass (13/13: 9 estimation unit + 4 UI smoke) and `flutter analyze` clean
 - [~] T24 Web preview checked in Chrome at localhost:8080 (sample data, detail screen, no console errors); device performance pass pending
-- [~] T25 Release APK build running (retry after server restart)
+- [x] T25 Release APK built and verified: `build/app/outputs/flutter-apk/app-release.apk` (53.63 MB, v1.0.0, minSdk 24 / target 36); desktop copy at `C:\Users\keerthi\Desktop\CommunityLink-release.apk`
 - [ ] T26 Release AAB build + verify
 - [~] T27 README written incl. web preview; final project context update pending artifacts
 - [ ] T28 Git delivery via commit-progression skill (only after explicit authorization)
