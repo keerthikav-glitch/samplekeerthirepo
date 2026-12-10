@@ -26,3 +26,17 @@ git_push[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]remote_-v
 git_remote_set-url_origin_[LCONTROL][LSHIFT]V
 gti_[BACKSPACE][BACKSPACE][BACKSPACE]it_remote_-v
 git_add_.
+git_commit_-_m[BACKSPACE][BACKSPACE]m_[RSHIFT]'_first_commit_[RSHIFT]'
+[UP]
+[UP]
+git_config_--lisy[BACKSPACE]t
+
+
+
+
+
+gi_[BACKSPACE]t_pull
+
+
+[Window: README.md - template - Visual Studio Code - at 2026-12-10T09:50:53] git_add_./comm
+/cofirst_commit
